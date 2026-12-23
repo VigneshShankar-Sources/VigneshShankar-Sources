@@ -1,47 +1,42 @@
-# Vignesh-Resources
+<img src="handshake.svg" width="100%" alt="Two painted hands reaching for each other. A loading wheel turns between the fingertips.">
 
-## 👋 About Me
-I am **Vignesh**, currently pursuing my 3rd year in the **VLSI Design**.  
-My interests include **Front-End Design**, **IoT & Embedded Systems**, and exploring innovative hardware-software integration.  
-I aim to build a strong foundation in **chip design** and contribute to real-world projects in **semiconductors and embedded solutions**.  
+<p align="center"><em>waiting for a handshake.</em></p>
 
----
+<h2>hi, i’m vignesh shankar.</h2>
 
-## 🛠️ Skills & Tools
-- **Programming Languages**: Python, C, C++, Mruby  
-- **Web Development**: HTML, CSS  
-- **Hardware & Embedded Systems**: Arduino, IoT Prototyping  
-- **Design & Visualization**: Blender, Photoshop  
-- **Additional Tools**: Git/GitHub, Linux Basics  
+<p>I study VLSI design at Chennai Institute of Technology. I like building things I can control with my hands. Sometimes that means wiring a sensor to an Arduino. Other times it means waving at my webcam until something interesting happens.</p>
 
----
+<p>That’s how I like to think about <a href="https://github.com/VigneshShankar-Sources/NEUROVERSE">NEUROVERSE</a>. It tracks my hands through a webcam and lets me trigger four animated powers. The next input I want to try is a muscle signal from an EMG sensor.</p>
 
-## 📖 Currently Learning
-- **Verilog HDL** for digital design  
-- **Data Structures & Algorithms** to strengthen problem-solving  
-- Exploring **IoT + VLSI integration** for real-world applications  
+<p>I’m also learning to describe digital circuits in Verilog. When I’m away from the breadboard, I work on 3D scenes in Blender and experiment with web design in <a href="https://github.com/VigneshShankar-Sources/velvet-studio">Velvet Studio</a>.</p>
 
----
-## 🚀 Projects
-Here are some of my works hosted on GitHub:  
+<h3>another use for a camera</h3>
 
-- 🔹 [VLSI Frontend Mini Projects](https://vigneshshankar-sources.github.io/VisitorTime-website)  
+<p>How much light does a road sign reflect back toward a driver? For the NHAI Hackathon 2026, I worked on <a href="https://github.com/VigneshShankar-Sources/ReflectAI">ReflectAI</a>, a project to measure that property, called retroreflectivity.</p>
 
-*(More coming soon — stay tuned!)*  
+<h3>practice log</h3>
 
+<p><a href="https://leetcode.com/u/Vikscore/"><strong>LeetCode · Vikscore ↗</strong></a>　 I mostly solve problems in Java and Python.</p>
 
+<a href="https://leetcode.com/u/Vikscore/"><img src="practice.svg" width="100%" alt="131 problems solved. 86 easy, 42 medium, 3 hard. Best streak of 69 days."></a>
 
-## 📈 Competitive Programming
-[LeetCode Stats](https://leetcode.com/u/vigneshcoder22)  
+<p><a href="https://github.com/VigneshShankar-Sources?tab=overview"><strong>GitHub contributions ↗</strong></a>　 January – 23 December 2026</p>
 
----
+<a href="https://github.com/VigneshShankar-Sources?tab=overview"><img src="activity.svg" width="100%" alt="33 contributions across 15 active days. Monthly counts from January to December: 1, 0, 3, 6, 7, 0, 1, 2, 2, 3, 3, 5."></a>
 
-## 📊 GitHub Stats
-![Vignesh's GitHub stats](https://github-readme-stats.vercel.app/api?username=Vignesh-Resources&show_icons=true&theme=default)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Vignesh-Resources&layout=compact&theme=default)  
+<p><em>Recorded 23 December 2026. Open either chart for my latest activity.</em></p>
 
----
+<details>
+<summary>why are the hands still loading?</summary>
 
-## 📫 Connect with Me
-- **Email**: [vigneshss2006@gmail.com](mailto:vigneshss2006@gmail.com)  
-- **LinkedIn**: [linkedin.com/in/vickyysha08](https://www.linkedin.com/in/vickyysha08)  
+<p>One side has data. The other side has to be ready to take it. In a synchronous ready/valid interface, both signals need to be high on the same rising clock edge.</p>
+
+<pre><code>assign transfer = valid &amp; ready;</code></pre>
+
+<p>The painter forgot to wire up the clock.</p>
+
+</details>
+
+<hr>
+
+<p align="center"><a href="mailto:vigneshss2006@gmail.com">email</a>　·　<a href="https://www.linkedin.com/in/vickyysha08/">linkedin</a>　·　Chennai, India</p>
