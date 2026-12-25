@@ -2,7 +2,7 @@
 
 <p align="center"><em>waiting for a handshake.</em></p>
 
-<h2>hi, i’m vignesh shankar.</h2>
+<h2>Hi, I’m Vignesh Shankar.</h2>
 
 <p>I study VLSI design at Chennai Institute of Technology. I like building things I can control with my hands. Sometimes that means wiring a sensor to an Arduino. Other times it means waving at my webcam until something interesting happens.</p>
 
